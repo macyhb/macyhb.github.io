@@ -1,5 +1,188 @@
+
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>About — Macy Hanzlik</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css"></head>
-<body><header class="site-header"><a class="wordmark" href="index.html">Macy Hanzlik<span>.</span></a><button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">Menu</button><nav class="nav"><a href="index.html">Home</a><a href="work.html">Selected work</a><a href="audio.html">Audio</a><a class="active" href="about.html">About</a></nav></header>
-<main class="inner-page about-page"><p class="eyebrow">A little context</p><h1 class="page-title">About</h1><div class="about-layout"><div><p class="about-lede">I'm a New York-based journalist interested in accountability reporting and the institutions that shape people's lives.</p><p>I'm currently pursuing a master's degree in journalism at the Craig Newmark Graduate School of Journalism at CUNY, where I focus on accountability and data journalism.</p><p>My reporting interests include higher education, local government, public records, immigration and audio journalism. My work has appeared in [add publications].</p><p>Before graduate school, I studied political science and European studies at Columbia University and Trinity College Dublin.</p><p><a class="text-link" href="mailto:YOUR-EMAIL@example.com">Get in touch ↗</a></p></div><aside class="details-panel"><p class="eyebrow">Areas of interest</p><ul><li>Investigative & accountability reporting</li><li>Higher education</li><li>Local government & public policy</li><li>Data journalism</li><li>Audio & podcasting</li></ul><p class="eyebrow">Tools & methods</p><p>Python · R · FOIA · OSINT · Geolocation · Data visualization · Audio production</p><p class="eyebrow">Based in</p><p>New York City</p></aside></div></main>
-<footer class="site-footer"><a class="wordmark" href="index.html">Macy Hanzlik<span>.</span></a><p>Journalist based in New York City.</p><a href="mailto:YOUR-EMAIL@example.com">Get in touch ↗</a><small>© <span id="year"></span> Macy Hanzlik</small></footer><script src="script.js"></script></body></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="About Macy Hanzlik-Barend, a New York-based journalist focused on accountability and data journalism.">
+  <title>About | Macy Hanzlik-Barend</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="wordmark" href="index.html">Macy Hanzlik-Barend<span>.</span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">Menu</button>
+    <nav class="nav">
+      <a href="work.html">Work</a>
+      <a href="#audio">Audio &amp; Production</a>
+      <a class="active" href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main class="about-page">
+
+    <section class="about-intro">
+      <div class="about-intro-copy">
+        <p class="eyebrow">About</p>
+        <h1>A little about me.</h1>
+        <p class="intro">
+          I'm a New York-based journalist focused on accountability and data journalism.
+          My reporting examines how institutions make decisions, how they exercise power,
+          and how those decisions affect the people living with the consequences.
+        </p>
+        <p>
+          My work has appeared in The Intercept, Connecticut Public, Bronx Times,
+          Prism, NYC News Service and other local and national outlets.
+        </p>
+      </div>
+      <div class="about-portrait">
+        <!-- Replace with your portrait when you're ready. -->
+        <img src="assets/portrait-placeholder.svg" alt="Portrait of Macy Hanzlik-Barend">
+      </div>
+    </section>
+
+    <section class="about-section audio-section" id="audio">
+      <p class="eyebrow">Audio &amp; Production</p>
+      <h2>Working across sound and story.</h2>
+      <div class="audio-feature">
+        <div class="audio-feature-art">
+          <span>WKCR-FM</span>
+          <strong>MONDAY<br>MORNINGSIDE</strong>
+          <small>NEWS &amp; CULTURE</small>
+        </div>
+        <div class="audio-feature-copy">
+          <p class="card-meta">WKCR-FM NEW YORK 89.9</p>
+          <h3>Monday Morningside</h3>
+          <p>
+            A weekly news hour covering the stories shaping Columbia and the
+            surrounding community. As News &amp; Arts Director, I helped lead the
+            student newsroom and develop the program's reporting and production.
+          </p>
+          <!-- Replace YOUR-SPOTIFY-LINK with the show's Spotify URL. -->
+          <a class="text-link" href="YOUR-SPOTIFY-LINK" target="_blank" rel="noopener">Listen on Spotify ↗</a>
+        </div>
+      </div>
+
+      <div class="audio-credits">
+        <div class="audio-credit">
+          <h3>Connecticut Public</h3>
+          <p>Wrote, edited and produced stories and spots for All Things Considered and Morning Edition, covering state politics, public policy and communities across Connecticut.</p>
+        </div>
+        <div class="audio-credit">
+          <h3>On the Media, WNYC</h3>
+          <p>Research, script fact-checking, pre-interviews, booking and tape preparation for the public radio program.</p>
+        </div>
+        <div class="audio-credit">
+          <h3>FilmNation</h3>
+          <p>Podcast development research, script development, copy editing and transcription, including work on the transition of SNAFU into a video podcast.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section">
+      <p class="eyebrow">Experience</p>
+      <h2>Reporting and newsroom work.</h2>
+
+      <div class="experience-list">
+        <article class="experience-item">
+          <div class="experience-heading">
+            <h3>Dateline NBC</h3>
+            <span>June to September 2026</span>
+          </div>
+          <p class="experience-role">Primetime News Intern</p>
+          <p>Researched stories for Dateline and its podcast programming, reviewed court records and other documents, fact-checked scripts, prepared host questions, and handled media requests and archival footage research.</p>
+        </article>
+
+        <article class="experience-item">
+          <div class="experience-heading">
+            <h3>WNYC, On the Media</h3>
+            <span>2026</span>
+          </div>
+          <p class="experience-role">Editorial Intern</p>
+          <p>Supported the production team through research, script fact-checking, pre-interviews, guest booking and tape preparation.</p>
+        </article>
+
+        <article class="experience-item">
+          <div class="experience-heading">
+            <h3>WKCR-FM New York 89.9</h3>
+            <span>2023 to June 2026</span>
+          </div>
+          <p class="experience-role">News &amp; Arts Director</p>
+          <p>Led a student newsroom of more than 20 journalists and coordinated coverage across a station with more than 50 hosts and reporters. Helped oversee weekly news programming and live coverage, including the 2024 Columbia campus protests.</p>
+        </article>
+
+        <article class="experience-item">
+          <div class="experience-heading">
+            <h3>Connecticut Public</h3>
+            <span>Summer 2025</span>
+          </div>
+          <p class="experience-role">Valerie Friedman Emerging Journalist Intern</p>
+          <p>Reported, wrote, edited and produced digital and broadcast stories for All Things Considered and Morning Edition, including coverage of the Connecticut legislature and state budget.</p>
+        </article>
+
+        <article class="experience-item">
+          <div class="experience-heading">
+            <h3>FilmNation Entertainment</h3>
+            <span>January to May 2025</span>
+          </div>
+          <p class="experience-role">Podcast Development Intern</p>
+          <p>Conducted research and supported podcast development, script work, copy editing and transcription.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="about-section">
+      <p class="eyebrow">Education</p>
+      <h2>Education.</h2>
+      <div class="education-list">
+        <article class="education-item">
+          <h3>Craig Newmark Graduate School of Journalism at CUNY</h3>
+          <p>Master of Arts in Journalism, expected December 2026</p>
+          <p>Focus on accountability and data journalism.</p>
+        </article>
+        <article class="education-item">
+          <h3>Columbia University</h3>
+          <p>Bachelor of Arts in Political Science, minor in Latin American Studies, May 2025</p>
+          <p>Magna Cum Laude.</p>
+        </article>
+        <article class="education-item">
+          <h3>Trinity College Dublin</h3>
+          <p>European Studies, First Class Honours</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="about-section">
+      <p class="eyebrow">Skills &amp; Methods</p>
+      <h2>Tools of the trade.</h2>
+      <div class="skills-list">
+        <p><strong>Reporting:</strong> Public records, FOIA, investigative research, interviews, fact-checking</p>
+        <p><strong>Data:</strong> Python, R, Datawrapper, data analysis and visualization</p>
+        <p><strong>Digital research:</strong> OSINT, geolocation, visual verification, digital forensics</p>
+        <p><strong>Audio &amp; production:</strong> Adobe Audition, Pro Tools, Descript, Riverside, Audacity</p>
+        <p><strong>Languages:</strong> Spanish, advanced proficiency</p>
+      </div>
+    </section>
+
+    <section class="about-section contact-section">
+      <p class="eyebrow">Contact</p>
+      <h2>Get in touch.</h2>
+      <p>For story tips, collaborations or other inquiries:</p>
+      <a class="text-link" href="mailto:YOUR-EMAIL@example.com">YOUR-EMAIL@example.com ↗</a>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <a class="wordmark" href="index.html">Macy Hanzlik-Barend<span>.</span></a>
+    <a href="mailto:YOUR-EMAIL@example.com">Contact</a>
+    <small>© <span id="year"></span> Macy Hanzlik-Barend</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
