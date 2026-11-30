@@ -60,3 +60,22 @@
 .art-olive {
   background: #8490a1;
 }
+
+
+
+/* Work page introduction alignment */
+.page-intro {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 90px 40px 48px;
+  box-sizing: border-box;
+}
+
+.page-intro h1 {
+  max-width: 760px;
+}
+
+.page-intro .intro {
+  max-width: 650px;
+}
+
