@@ -204,3 +204,12 @@
   }
 }
 
+
+/* Homepage featured story images */
+.card-image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: center;
+}
