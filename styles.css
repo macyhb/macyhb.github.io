@@ -264,8 +264,9 @@
 
 /* Force homepage portrait size */
 .hero .hero-image-wrap {
-  width: 260px !important;
-  max-width: 260px !important;
+  width: 300px !important;
+  max-width: 300px !important;
+  transform: translateX(-30px);
   margin-left: auto !important;
 }
 
@@ -283,6 +284,8 @@
 }
 
 .about-portrait {
-  width: 170px !important;
-  height: 205px !important;
+  width: 190px !important;
+  height: 225px !important;
+  transform: translateX(-30px);
+
 }
