@@ -260,3 +260,29 @@
     height: 180px;
   }
 }
+
+
+/* Force homepage portrait size */
+.hero .hero-image-wrap {
+  width: 260px !important;
+  max-width: 260px !important;
+  margin-left: auto !important;
+}
+
+.hero .hero-image {
+  width: 100% !important;
+  height: auto !important;
+  aspect-ratio: auto !important;
+  object-fit: contain !important;
+}
+
+/* Move About portrait inward */
+.about-intro {
+  grid-template-columns: minmax(0, 1fr) 170px !important;
+  gap: 48px !important;
+}
+
+.about-portrait {
+  width: 170px !important;
+  height: 205px !important;
+}
