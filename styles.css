@@ -298,3 +298,17 @@
   aspect-ratio: 1.25;
   object-fit: cover;
 }
+
+
+.audio-feature-art {
+  width: 100%;
+  aspect-ratio: 1.3;
+  overflow: hidden;
+}
+
+.audio-feature-art img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
