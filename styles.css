@@ -289,3 +289,12 @@
   transform: translateX(-30px);
 
 }
+
+
+.card-image,
+.work-image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1.25;
+  object-fit: cover;
+}
